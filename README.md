@@ -24,6 +24,7 @@ Tech lead at Axis Communications in Sweden by day, [Empryo](https://empryo.com) 
 <div align="center">
 <img src="https://github-readme-stats-rouge-ten-64.vercel.app/api?username=proxysoul&show_icons=true&hide_border=true&bg_color=00000000&title_color=1eb4e0&icon_color=ff3d7f&text_color=888888&ring_color=9b6af5" height="165" alt="GitHub stats for proxysoul">
 <img src="https://github-readme-stats-rouge-ten-64.vercel.app/api/top-langs/?username=proxysoul&layout=compact&hide_border=true&bg_color=00000000&title_color=1eb4e0&text_color=888888&langs_count=8" height="165" alt="Top languages for proxysoul">
+<a href="https://git-wrapped.com/2026/proxysoul"><img src="https://git-wrapped.com/api/github/wrapped-card?username=proxysoul&theme=0" height="165" alt="@proxysoul's GitHub Wrapped 2026"></a>
 </div>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img alt="My stack: TypeScript, Bun, React, Next.js, Tailwind CSS, Node.js, Hono, Electron, Cloudflare, PostgreSQL, GraphQL, Docker, Neovim, Figma, Kotlin, Unity. Mote hops across and squashes each tile." src="assets/stack-light.svg" width="100%"></picture>
